@@ -46,7 +46,7 @@ dev_dependencies:
   glob: ^2.2.0
   injectable_generator: ^3.1.4
   json_serializable: ^6.15.2
-  retrofit_generator: ^10.3.3
+  retrofit_generator: ^10.3.4
 
 dart_pre_commit:
   flutter-compat: false
