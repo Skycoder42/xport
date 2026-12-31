@@ -1,6 +1,6 @@
 name: xport
 description: A cli tool to export Apple provisioning profiles and signing certificates and upload them to GitHub Secrets.
-version: 1.2.5
+version: 1.2.6
 repository: https://github.com/Skycoder42/xport
 
 environment:
@@ -20,7 +20,7 @@ dependencies:
   cli_util: ^0.6.2
   code_assets: ^2.2.0
   collection: ^1.19.1
-  dio: ^5.11.1
+  dio: ^5.12.0
   ffi: ^2.2.0
   freezed_annotation: ^3.1.0
   get_it: ^9.3.0
